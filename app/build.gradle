@@ -1,0 +1,7 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'home.dangbei.shutdown'
+    compileSdk 33
+    defaultConfig { applicationId 'home.dangbei.shutdown'; minSdk 16; targetSdk 33; versionCode 1; versionName '1.0' }
+    buildTypes { release { minifyEnabled false } }
+}
